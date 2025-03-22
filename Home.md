@@ -5,14 +5,10 @@
 ## 기본 정보
 - API URL: `https://img.aleph.kr`
 
----
-
 ## 인증
 일부 엔드포인트는 사용자 인증을 요구합니다. 인증은 HTTP 헤더의 `X-Username`과 `X-Secret` 값을 통해 처리됩니다.
 - `X-Username`: 사용자 이름
 - `X-Secret`: 사용자의 비밀번호 (랜덤 생성 후 제공)
-
----
 
 ## 엔드포인트 목록
 
