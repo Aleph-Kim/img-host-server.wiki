@@ -85,10 +85,13 @@ GET /files/{username}/{filename}
   - 경로 파라미터: 
     - `username`: 사용자 이름
     - `filename`: 다운로드할 파일명
+    - `size`: 리사이징할 크기 (예: "100x100")
 - **응답**
   - 성공: 파일 데이터 (Content-Type은 파일 형식에 따라 다름)
   - 실패: 
     - `400 Bad Request`: 경로 파라미터 누락
+    - `400 Bad Request`: 잘못된 크기 형식
+    - `400 Bad Request`: 지원하지 않는 이미지 형식
     - `404 Not Found`: 파일이 존재하지 않음
 - **참고사항**: 인증이 필요하지 않음
 
