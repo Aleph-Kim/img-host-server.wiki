@@ -92,6 +92,7 @@ GET /files/{username}/{filename}
     - `400 Bad Request`: 경로 파라미터 누락
     - `400 Bad Request`: 잘못된 크기 형식
     - `400 Bad Request`: 지원하지 않는 이미지 형식
+      - 지원하는 이미지 형식: jpg, jpeg, png, webp
     - `404 Not Found`: 파일이 존재하지 않음
 - **참고사항**: 인증이 필요하지 않음
 
